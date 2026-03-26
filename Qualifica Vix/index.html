@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qualifica VIX - Seu Futuro Começa Aqui</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>Qualifica VIX</h1>
+        <p>A porta de entrada para a sua qualificação profissional em Vitória.</p>
+    </header>
+
+    <div class="container">
+        <h2>👋 Bem-vindo ao Hub Oficial</h2>
+        <p>Aqui você encontra todas as informações, instruções e o link direto para a inscrição nos cursos gratuitos oferecidos pela Prefeitura de Vitória.</p>
+
+        <section id="beneficios" style="margin-top: 30px;">
+            <h2 style="text-align: center;">Por que estudar no Qualifica VIX?</h2>
+            <ul>
+                <li>100% Gratuito</li>
+                <li>Certificado ao Final</li>
+                <li>Foco no Mercado Local</li>
+                <li>Apoio à Inserção no Emprego</li>
+                <li>Diversas Áreas de Conhecimento</li>
+            </ul>
+        </section>
+
+        <section id="cursos">
+            <h2 style="grid-column: 1 / -1; text-align: center;">Próximas Turmas Disponíveis</h2>
+            
+            <div class="card-curso">
+                <h3>Curso 1: Informática Básica</h3>
+                <p>Aprenda a usar o computador e softwares essenciais para o mercado de trabalho.</p>
+                <div class="botoes-curso">
+                    <a href="#" class="btn-inscricao">Inscrever-se</a>
+                    <button class="btn-notificar" onclick="notificar(this, 'Informática Básica')">🔔</button>
+                </div>
+            </div>
+
+            <div class="card-curso">
+                <h3>Curso 2: Gestão de Negócios</h3>
+                <p>Domine as técnicas de gestão e empreendedorismo para alavancar sua carreira.</p>
+                <div class="botoes-curso">
+                    <a href="#" class="btn-inscricao">Inscrever-se</a>
+                    <button class="btn-notificar" onclick="notificar(this, 'Gestão de Negócios')">🔔</button>
+                </div>
+            </div>
+
+            <div class="card-curso">
+                <h3>Curso 3: Marketing Digital</h3>
+                <p>Aprenda estratégias de marketing digital e transforme sua presença online.</p>
+                <div class="botoes-curso">
+                    <a href="#" class="btn-inscricao">Inscrever-se</a>
+                    <button class="btn-notificar" onclick="notificar(this, 'Marketing Digital')">🔔</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="faq" style="margin-top: 60px;">
+            <h2 style="text-align: center;">Perguntas Frequentes</h2>
+            <div class="faq-item">
+                <strong>Como me inscrever?</strong>
+                <p>Clique no botão "Inscrever-se" no curso desejado e preencha o formulário com seus dados.</p>
+            </div>
+            <div class="faq-item">
+                <strong>Os cursos são realmente gratuitos?</strong>
+                <p>Sim! Todos os cursos oferecidos pelo Qualifica VIX são totalmente gratuitos para moradores de Vitória.</p>
+            </div>
+            <div class="faq-item">
+                <strong>Quando começam as próximas turmas?</strong>
+                <p>As datas das próximas turmas estão listadas em cada card. Fique atento às inscrições!</p>
+            </div>
+            <div class="faq-item">
+                <strong>Vou receber um certificado?</strong>
+                <p>Sim! Ao completar o curso com frequência mínima, você receberá um certificado reconhecido.</p>
+            </div>
+        </section>
+
+        <section id="redes-sociais">
+            <h2>Siga-nos nas Redes Sociais</h2>
+            <a href="https://facebook.com/qualificavix" target="_blank">📘 Facebook</a>
+            <a href="https://instagram.com/qualificavix" target="_blank">📷 Instagram</a>
+            <a href="https://twitter.com/qualificavix" target="_blank">🐦 Twitter</a>
+            <a href="https://youtube.com/qualificavix" target="_blank">📺 YouTube</a>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Qualifica VIX - Prefeitura Municipal de Vitória, ES</p>
+        <p>Todos os direitos reservados. | Desenvolvido com 💙</p>
+    </footer>
+
+    <!-- Chatbot QualiBot -->
+    <button class="chat-button" onclick="toggleChat()"></button>
+    <div class="chat-window">
+        <div class="chat-header">
+            <h3>🤖 QualiBot</h3>
+            <button class="chat-close" onclick="toggleChat()">✕</button>
+        </div>
+        <div class="chat-messages" id="chatMessages">
+            <div class="message bot">
+                <div class="message-content">Olá! 👋 Bem-vindo ao Qualifica VIX. Como posso ajudá-lo?</div>
+            </div>
+        </div>
+        <div class="chat-options" id="chatOptions">
+            <button class="option-button" onclick="selectOption('Quais são os cursos disponíveis?')">Cursos disponíveis</button>
+            <button class="option-button" onclick="selectOption('Como me inscrever?')">Inscrição</button>
+            <button class="option-button" onclick="selectOption('Há suporte técnico?')">Suporte</button>
+            <button class="option-button" onclick="selectOption('Os cursos são realmente gratuitos?')">Cursos gratuitos</button>
+            <button class="option-button" onclick="selectOption('Quando começam as próximas turmas?')">Próximas turmas</button>
+            <button class="option-button" onclick="selectOption('Vou receber um certificado?')">Certificado</button>
+            <button class="option-button" onclick="selectOption('Falar com um atendente')">Falar com atendente</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
